@@ -15,43 +15,48 @@
       "icon": "fa-brands fa-whatsapp",
       "label": "Whatsapp Utama",
       "url": "https://wa.me/085876027452"
+    },
+    {
+      "icon": "fa-brands fa-whatsapp",
+      "label": "Whatsapp Cadangan",
+      "url": "https://wa.me/085746018575"
+    },
+    {
+      "icon": "fa-brands fa-whatsapp",
+      "label": "Group Rental & Jasa Lainnya",
+      "url": "https://chat.whatsapp.com/DTd7S5IA2MNArcH0Uwdbxr?s=cl&p=i&iam=2"
+    },
+    {
+      "icon": "fa-brands fa-whatsapp",
+      "label": "Group JB All Game",
+      "url": "https://chat.whatsapp.com/EVmbHtZU2T2HdyLG8fmi8V?s=cl&p=i&iam=2"
+    },
+    {
+      "icon": "fa-solid fa-link",
+      "label": "Saluran Rental",
+      "url": "https://whatsapp.com/channel/0029VbDiFqf96H4KtPvPlz1z"
+    },
+    {
+      "icon": "fa-brands fa-whatsapp",
+      "label": "Saluran Stock Epep",
+      "url": "https://whatsapp.com/channel/0029Vapm1HnC1Fu5iJcknU0j"
+    },
+    {
+      "icon": "fa-brands fa-tiktok",
+      "label": "Tiktok Rental",
+      "url": "https://whatsapp.com/channel/0029Vapm1HnC1Fu5iJcknU0j"
+    },
+    {
+      "icon": "fa-brands fa-instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/@kokopayy_"
     }
   ],
   "socials": [
     {
       "icon": "fa-brands fa-whatsapp",
-      "aria": "Whatsapp Cadangan",
-      "url": "https://wa.me/085746018575"
-    },
-    {
-      "icon": "fa-brands fa-instagram",
-      "aria": "Instagram",
-      "url": "https://instagram.com/@kokopayy_"
-    },
-    {
-      "icon": "fa-brands fa-whatsapp",
-      "aria": "Grup Rental & Jasa Lainnya",
-      "url": "https://chat.whatsapp.com/DTd7S5IA2MNArcH0Uwdbxr?s=cl&p=i&iam=2"
-    },
-    {
-      "icon": "fa-brands fa-whatsapp",
-      "aria": "Group Jb AllGame",
-      "url": "https://chat.whatsapp.com/EVmbHtZU2T2HdyLG8fmi8V?s=cl&p=i&iam=2"
-    },
-    {
-      "icon": "fa-brands fa-whatsapp",
-      "aria": "Saluran Rental",
-      "url": "https://whatsapp.com/channel/0029VbDiFqf96H4KtPvPlz1z"
-    },
-    {
-      "icon": "fa-brands fa-whatsapp",
-      "aria": "Saluran Stock Epep",
-      "url": "https://whatsapp.com/channel/0029Vapm1HnC1Fu5iJcknU0j"
-    },
-    {
-      "icon": "fa-brands fa-tiktok",
-      "aria": "Akun Tiktok Rental",
-      "url": "https://www.tiktok.com/@bosrental31?_r=1&_t=ZS-9CWRjqZwqdo"
+      "aria": "Whatsapp Utama",
+      "url": "https://wa.me/085876027452"
     }
   ]
 }
