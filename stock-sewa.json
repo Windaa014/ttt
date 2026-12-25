@@ -178,5 +178,19 @@
     "email": "akunsultan006@gmail.com",
     "password": "Sultan678",
     "uid": "9876543215"
+  },
+  {
+    "id": "ff-pelajar-tes",
+    "nama": "tes",
+    "deskripsi": "ted",
+    "kategori": "pelajar",
+    "foto": "https://ganga--link--ghhzdp9sv8hk.code.run/i/0zidesbtsn.jpg",
+    "status": "ready",
+    "expired_at": null,
+    "harga": 10000,
+    "durasi": {
+      "8": 10000,
+      "24": 20000
+    }
   }
 ]
