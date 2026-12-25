@@ -1,1 +1,21 @@
-{}
+{
+  "store": {
+    "name": "",
+    "desc": "",
+    "logo": "",
+    "copyright": ""
+  },
+  "wa": {
+    "order": "",
+    "utama": "",
+    "cadangan": ""
+  },
+  "links": [
+    {
+      "icon": "fa-brands fa-whatsapp",
+      "label": "Whatsapp Tes",
+      "url": "https://wa.me/6285178954342"
+    }
+  ],
+  "socials": []
+}
